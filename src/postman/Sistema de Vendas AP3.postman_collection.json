@@ -1,0 +1,133 @@
+{
+  "info": {
+    "_postman_id": "cb706928-84ff-4cfd-90e8-dc3960497dab",
+    "name": "Sistema de Vendas AP3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48031948"
+  },
+  "item": [
+    {
+      "name": "GET Clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/clientes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "clientes"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Produtos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/produtos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "produtos"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Estoque",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/estoque",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "estoque"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Vendas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/vendas",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "vendas"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST Cliente",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Cliente Teste\",\r\n  \"email\": \"cliente@email.com\",\r\n  \"cpf\": \"12345678900\",\r\n  \"telefone\": \"88999999999\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/clientes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "clientes"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST Vendas",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/vendas",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "vendas"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST Produto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Produto Teste\",\r\n  \"preco\": 10.50,\r\n  \"categoria\": \"ALIMENTO\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/produtos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "produtos"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
